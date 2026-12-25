@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chandan Verma | B.Tech CSE Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Chandan<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="greeting">Hello, I'm</p>
+      <h1 class="hero-name">Chandan Verma</h1>
+      <h2 class="hero-role">B.Tech CSE Student | Web Developer &amp; Problem Solver</h2>
+      <p class="hero-tagline">
+        3rd Semester Computer Science student at Chameli Devi Group of Institutions (CDGI), Indore.
+        Building responsive web experiences and core C++ applications.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="card about-card">
+        <p>
+          I am currently pursuing my <strong>Bachelor of Technology (B.Tech) in Computer Science Engineering (3rd Semester)</strong>
+          at <strong>Chameli Devi Group of Institutions (CDGI), Indore</strong>. I enjoy turning ideas into clean,
+          functional code—whether it's designing multi-page responsive websites with HTML, CSS, and JavaScript
+          or solving structured programming problems using C++ and Object-Oriented Programming (OOP).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="grid skills-grid">
+        <div class="card skill-card">
+          <h3>Languages</h3>
+          <div class="tags">
+            <span>C++</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Core CS</h3>
+          <div class="tags">
+            <span>OOP</span>
+            <span>Discrete Structures</span>
+            <span>File Handling</span>
+            <span>Exception Handling</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Tools</h3>
+          <div class="tags">
+            <span>VS Code</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>GitHub Pages</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="grid projects-grid">
+        <div class="card project-card">
+          <h3>NASA Website Design</h3>
+          <p>
+            A 5-page responsive web development mini-project featuring Home, Missions, News &amp; Events,
+            Jobs, and Login/Signup pages deployed via GitHub Pages.
+          </p>
+          <div class="tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>GitHub Pages</span>
+          </div>
+          <div class="project-links">
+            <a href="https://chandanverma02.github.io/Nasawebsitedemo/" target="_blank" rel="noopener">Live Demo &rarr;</a>
+            <a href="https://github.com/chandanverma02/Nasawebsitedemo" target="_blank" rel="noopener">GitHub &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <h3>Telephone Directory System</h3>
+          <p>
+            A menu-driven C++ mini-project built with core OOP concepts including inheritance, composition,
+            static members, friend functions, exception handling, and file handling.
+          </p>
+          <div class="tags">
+            <span>C++</span>
+            <span>OOP</span>
+            <span>File I/O</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/chandanverma02" target="_blank" rel="noopener">GitHub &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card project-card">
+          <h3>Freedom Physical Academy</h3>
+          <p>
+            A 5-page mobile-friendly website featuring training programs, results, enrollment forms,
+            and a custom tricolor theme designed for a local physical training academy in Indore.
+          </p>
+          <div class="tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Responsive UI</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/chandanverma02" target="_blank" rel="noopener">GitHub &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <div class="contact-wrapper">
+        <form id="contactForm" class="card contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your.email@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+        </form>
+
+        <div class="card contact-info">
+          <h3>Let's Connect</h3>
+          <p>Open to college collaborations, hackathons, and web development projects.</p>
+          <ul class="social-links">
+            <li><a href="https://github.com/chandanverma02" target="_blank" rel="noopener">GitHub: github.com/chandanverma02</a></li>
+            <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn: Connect with me</a></li>
+            <li><a href="mailto:youremail@example.com">Email: youremail@example.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Chandan Verma. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Link JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
