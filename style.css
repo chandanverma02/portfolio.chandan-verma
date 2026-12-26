@@ -322,6 +322,22 @@ h1, h2, h3, .logo {
 .social-links a:hover {
   text-decoration: underline;
 }
+.social-links li {
+  display: flex;
+  align-items: center;
+}
+
+.social-links a {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: opacity 0.2s ease;
+}
+
+.social-links a:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
 
 /* Footer */
 .footer {
